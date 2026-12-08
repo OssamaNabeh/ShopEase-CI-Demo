@@ -6,3 +6,4 @@ def test_calculate_total():
     result = calculate_total(100, 10)
 
     assert result == 10
+#Osama
